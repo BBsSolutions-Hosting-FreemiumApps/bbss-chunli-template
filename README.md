@@ -8,6 +8,10 @@ Exacte conversie van https://chunli.nl/ naar WordPress/CrocoBuilder op de Novami
 - `docs/fase-0-audit.md` — audit en sectie-inventaris van de bronsite.
 - `wp-content/novamira-sandbox/chunli-site-support.php` — centrale support-file per site (fase 1: sitetaal, paginatitel, meta description).
 
+## Doelomgeving
+
+WordPress-subsite: https://chunli-template-wp.bbss.pro. Fase 1-uitvoering (support-file in de sandbox + wp-cli-opties) vindt plaats zodra deze subsite bestaat.
+
 ## Werkwijze
 
 - Eén fase per prompt: eerst korte audit, dan de exacte wijziging.
