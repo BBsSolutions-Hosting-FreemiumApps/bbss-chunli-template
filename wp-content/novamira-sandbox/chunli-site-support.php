@@ -11,7 +11,7 @@ add_filter( 'language_attributes', function ( $output ) {
     return preg_replace( '~lang="[^"]*"~', 'lang="nl-NL"', $output );
 } );
 
-// 2. Paginatitel: scheidingsteken tussen sitenaam en slate.
+// 2. Paginatitel: scheidingsteken tussen sitenaam en sitebeschrijving.
 add_filter( 'document_title_separator', function () {
     return '—';
 } );

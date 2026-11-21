@@ -41,4 +41,4 @@ De volgorde is de volgorde van afhandelen. Cline en Devin checken deze punten v�
 4. **Per component vóór de uitvoering classificeren welke behandelvorm geldt en die in het plan opnemen** (de vier vormen in regel 2 hierboven); dit scheelt de zoekweg per bevinding.
 5. **Meetregels:** cache-busters nooit gereserveerde namen geven (tb = trackback geeft een 404-titel in de meting); id-tellingen altijd met woordgrens, `preg_match('~(?<![a-z0-9_-])id="X"~')`, om vals alarm te vermijden (data-id bevat id="X" als substring).
 6. **Cache- en opcache-discipline:** na elke file-write opcache_reset() + opcache_invalidate() + wp_cache_flush(); na elke meta/post-write clean_post_cache() + wp_cache_flush(). Meten via wp_remote_get met cache-buster naast een echte-browser-render (apify web_fetch met formats:["raw"], wait 9000) om ook het JS-gedrag te verifiëren.
-7. **Na elke fase rapporteren wat is geland en wachten op het volgend nummer of de volgend instructie van de opdrachtgever.**
+7. **Na elke fase rapporteren wat is geland en wachten op het volgende nummer of de volgende instructie van de opdrachtgever.**

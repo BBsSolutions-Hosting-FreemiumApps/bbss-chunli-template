@@ -1,4 +1,4 @@
-# Fase 0 — audit bronsite chunli.nii
+# Fase 0 — audit bronsite chunli.nl
 
 Opgehaald op 21-11-2026 van https://chunli.nl/. De bronsite is zelf al WordPress (skip-link "Ga naar de inhoud"); de conversie is een 1-op-1 herbouw in CrocoBuilder.
 
@@ -13,7 +13,7 @@ Opgehaald op 21-11-2026 van https://chunli.nl/. De bronsite is zelf al WordPress
 
 | Nr | data-section | Inhoud | Bijzonderheden |
 |---|---|---|---|
-| 1 | hero | H1 "Doorbreek oude patronen. Omarm jouw heelheid." + subtekst + intake-blok + "Introductie-Doorbraaksessies" met tarief EUR 250,- en mail/tel-CTA | aktive animatie mogelijk in de bron; toetsen bij de compile |
+| 1 | hero | H1 "Doorbreek oude patronen. Omarm jouw heelheid." + subtekst + intake-blok + "Introductie-Doorbraaksessies" met tarief EUR 250,- en mail/tel-CTA | eventuele animatie in de bron toetsen bij de compile |
 | 2 | filter | "Is deze plek voor jou?" met vijf bullets en contact-CTA | bullets met vette lead-ins |
 | 3 | about | "Van symptoom naar bron": Nancy Lee Wong, Chinese naam Chunli Lente Jasmijn, vijf kwalificaties, QiGong/TaiJi/xingqi/daoyin met Chinese karakters | Chinese karakters exact overnemen |
 | 4 | werkwijze | drie lopende teksten + cliëntcitaat | |
