@@ -1,0 +1,431 @@
+:root {
+  --color-teal-light: #64c6c2;
+  --color-teal-dark: #008181;
+  --color-red: #9d2933;
+  --color-contrast-dark: #480a0a;
+  --color-text: #313131;
+  --color-white: #ffffff;
+  --color-border-light: rgba(255, 255, 255, 0.35);
+  --color-border-dark: rgba(49, 49, 49, 0.15);
+  --color-table-head: rgba(72, 10, 10, 0.35);
+  --font-body: "Roboto", Arial, sans-serif;
+  --font-heading: "Roboto Slab", Georgia, serif;
+  --container-width: 72rem;
+  --section-padding: 4.5rem 1.5rem;
+  --radius: 0.375rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-white);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--color-red);
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.site-header__topbar {
+  background: var(--color-contrast-dark);
+  color: var(--color-white);
+  text-align: center;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+}
+
+.site-header__topbar a {
+  color: var(--color-white);
+}
+
+.nav {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+}
+
+.nav__brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.1;
+  color: var(--color-teal-dark);
+  text-decoration: none;
+  display: inline-flex;
+  flex-direction: column;
+}
+
+.nav__slogan {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.nav__link:hover {
+  color: var(--color-red);
+}
+
+main > section {
+  padding: var(--section-padding);
+}
+
+main > section > div {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+main h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  line-height: 1.25;
+  margin-bottom: 1.25rem;
+}
+
+main h3 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  margin: 1.75rem 0 0.75rem;
+}
+
+main p {
+  max-width: 46rem;
+  margin-bottom: 1rem;
+}
+
+main ul {
+  max-width: 46rem;
+  margin: 0 0 1.25rem 1.4rem;
+}
+
+main li {
+  margin-bottom: 0.5rem;
+}
+
+.hero {
+  background: var(--color-teal-dark);
+  color: var(--color-white);
+}
+
+.hero a {
+  color: var(--color-white);
+}
+
+.hero__title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  max-width: 22ch;
+}
+
+.hero__lead {
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  max-width: 42rem;
+  margin-bottom: 2rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn--primary {
+  background: var(--color-red);
+  border-color: var(--color-red);
+  color: var(--color-white);
+}
+
+.btn--primary:hover {
+  background: var(--color-contrast-dark);
+  border-color: var(--color-contrast-dark);
+}
+
+.btn--secondary {
+  background: var(--color-white);
+  border-color: var(--color-white);
+  color: var(--color-teal-dark);
+}
+
+.btn--secondary:hover {
+  background: transparent;
+  color: var(--color-white);
+}
+
+.doorbraaksessies {
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.voor-jou {
+  background: var(--color-teal-light);
+  color: var(--color-contrast-dark);
+}
+
+.voor-jou a {
+  color: var(--color-contrast-dark);
+}
+
+.over-mij {
+  background: var(--color-red);
+  color: var(--color-white);
+}
+
+.over-mij a {
+  color: var(--color-white);
+}
+
+.werkwijze {
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.werkwijze__quote {
+  max-width: 42rem;
+  margin: 1.5rem 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 4px solid var(--color-red);
+  font-style: italic;
+}
+
+.werkwijze__cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.lichaam {
+  background: var(--color-teal-dark);
+  color: var(--color-white);
+}
+
+.lichaam a {
+  color: var(--color-white);
+}
+
+.lichaam__organ {
+  font-family: var(--font-heading);
+}
+
+.reactie {
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.yin-yang {
+  background: var(--color-teal-dark);
+  color: var(--color-white);
+}
+
+.yin-yang a {
+  color: var(--color-white);
+}
+
+.tarieven {
+  background: var(--color-red);
+  color: var(--color-white);
+}
+
+.tarieven a {
+  color: var(--color-white);
+}
+
+.tarieven__table {
+  width: 100%;
+  max-width: 52rem;
+  margin: 1.5rem 0 2.25rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border: 1px solid var(--color-border-light);
+}
+
+.tarieven__table th,
+.tarieven__table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border-light);
+  word-wrap: break-word;
+}
+
+.tarieven__table thead th {
+  background: var(--color-table-head);
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+}
+
+.tarieven__table th:nth-child(1) {
+  width: 52%;
+}
+
+.tarieven__table th:nth-child(2),
+.tarieven__table th:nth-child(3) {
+  width: 24%;
+}
+
+.tarieven__table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.behandelweg {
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.behandelweg__details,
+.behandelweg__faq-item {
+  max-width: 46rem;
+  margin-bottom: 1rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius);
+  background: var(--color-white);
+}
+
+.behandelweg__summary,
+.behandelweg__faq-question {
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-teal-dark);
+}
+
+.behandelweg__body,
+.behandelweg__faq-answer {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+}
+
+.abonnement {
+  background: var(--color-teal-light);
+  color: var(--color-contrast-dark);
+}
+
+.abonnement a {
+  color: var(--color-contrast-dark);
+}
+
+.lessen {
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.contact {
+  background: var(--color-red);
+  color: var(--color-white);
+}
+
+.contact__link {
+  color: var(--color-white);
+  font-weight: 700;
+}
+
+.site-footer {
+  background: var(--color-contrast-dark);
+  color: var(--color-white);
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+.site-footer__container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.site-footer__name {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.site-footer__slogan {
+  margin-bottom: 1rem;
+}
+
+.site-footer__copy {
+  font-size: 0.875rem;
+  color: var(--color-teal-light);
+  margin-bottom: 0;
+}
+
+@media (max-width: 48rem) {
+  :root {
+    --section-padding: 3rem 1.25rem;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .tarieven__table {
+    font-size: 0.875rem;
+  }
+
+  .tarieven__table th,
+  .tarieven__table td {
+    padding: 0.6rem 0.6rem;
+  }
+}
